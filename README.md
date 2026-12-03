@@ -1,5 +1,7 @@
 # OriginTrail DKG MCP Server (example)
 
+> **This example is no longer maintained.** The current DKG MCP server ships with the DKG node: `npm install -g @origintrail-official/dkg`, then `dkg mcp setup`. See https://github.com/OriginTrail/dkg.
+
 ## Overview
 The OriginTrail DKG MCP Server connects MCP-compatible agents with the OriginTrail Decentralized Knowledge Graph (DKG), making it easy to create, retrieve, link, and exchange verifiable knowledge.
 
